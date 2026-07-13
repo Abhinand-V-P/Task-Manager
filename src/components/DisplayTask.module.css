@@ -1,0 +1,48 @@
+.container{
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 0.6rem;
+    gap: 0.3rem;
+    /* border-bottom: 1px dashed #000; */
+    border: 1px solid #10B981;
+    border-radius: 0.4rem;
+    padding: 1rem;
+    align-items: center;
+}
+.container button{
+    cursor: pointer;
+    padding: 0.2rem;
+    height: 30px;
+    border: 1px solid transparent;
+    border-radius: 0.2rem;
+    color: #fff;
+    width: 110px;
+}
+.container .taskTitle{
+    width: 100%;
+}
+.container select{
+    padding: 0.2rem;
+    height: 30px;
+    cursor: pointer;
+    border: 1px solid #000;
+    border-radius: 0.2rem;
+}
+.container select:focus{
+    outline: none;
+}
+.dltbtn{
+    background: red;
+    color: #fff;
+    padding: 0.4rem;
+}
+.button{
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+@media only screen and (min-width:768px){
+    .container .taskTitle{
+        width: 50%;
+    }
+}
